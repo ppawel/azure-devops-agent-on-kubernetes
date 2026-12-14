@@ -177,6 +177,11 @@ print_header "3. Configuring Azure Pipelines agent..."
 
 print_header "4. Running Azure Pipelines agent..."
 
+if [ -S /var/run/docker.sock ]; then
+  sudo chgrp docker /var/run/docker.sock
+  sudo chmod 660 /var/run/docker.sock
+fi
+
 chmod +x ./run.sh
 
 # To be aware of TERM and INT signals call ./run.sh
