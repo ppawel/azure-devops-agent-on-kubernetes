@@ -19,7 +19,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     apt-transport-https \
     apt-utils \
     ca-certificates \
-    libicu74 \
     curl \
     git \
     git-lfs \
